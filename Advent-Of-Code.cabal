@@ -1,111 +1,143 @@
-cabal-version:      3.0
-name:               Advent-Of-Code
-version:            0.1.0.0
+cabal-version: 3.0
+name: Advent-Of-Code
+version: 0.1.0.0
 -- synopsis:
 -- description:
-license:            0BSD
-author:             Sheinxy
-maintainer:         none
+license: 0BSD
+author: Sheinxy
+maintainer: none
 -- copyright:
-build-type:         Simple
--- extra-source-files:
+build-type: Simple
 
+-- extra-source-files:
 common warnings
-    ghc-options: -Wall
+  ghc-options: -Wall
+
 common days
-    other-modules: Day01.Main,
-               Day02.Main,
-               Day03.Main,
-               Day04.Main,
-               Day05.Main,
-               Day06.Main,
-               Day07.Main,
-               Day08.Main,
-               Day09.Main,
-               Day10.Main,
-               Day11.Main,
-               Day12.Main,
-               Day13.Main,
-               Day14.Main,
-               Day15.Main,
-               Day16.Main,
-               Day17.Main,
-               Day18.Main,
-               Day19.Main,
-               Day20.Main,
-               Day21.Main,
-               Day22.Main,
-               Day23.Main,
-               Day24.Main,
-               Day25.Main
+  other-modules:
+    Day01.Main
+    Day02.Main
+    Day03.Main
+    Day04.Main
+    Day05.Main
+    Day06.Main
+    Day07.Main
+    Day08.Main
+    Day09.Main
+    Day10.Main
+    Day11.Main
+    Day12.Main
+    Day13.Main
+    Day14.Main
+    Day15.Main
+    Day16.Main
+    Day17.Main
+    Day18.Main
+    Day19.Main
+    Day20.Main
+    Day21.Main
+    Day22.Main
+    Day23.Main
+    Day24.Main
+    Day25.Main
+
 common days_new
-    other-modules: Day01.Main,
-               Day02.Main,
-               Day03.Main,
-               Day04.Main,
-               Day05.Main,
-               Day06.Main,
-               Day07.Main,
-               Day08.Main,
-               Day09.Main,
-               Day10.Main,
-               Day11.Main,
-               Day12.Main
+  other-modules:
+    Day01.Main
+    Day02.Main
+    Day03.Main
+    Day04.Main
+    Day05.Main
+    Day06.Main
+    Day07.Main
+    Day08.Main
+    Day09.Main
+    Day10.Main
+    Day11.Main
+    Day12.Main
 
 library
-    import:           warnings
-    exposed-modules:  AOC, AOC.Utils
-    -- other-modules:
-    -- other-extensions:
-    build-depends:    base, 
-                      bytestring,
-                      http-client,
-                      http-conduit,
-                      http-types,
-                      regex-tdfa
-    hs-source-dirs:   common
-    default-language: Haskell2010
+  import: warnings
+  exposed-modules:
+    AOC
+    AOC.Utils
+
+  -- other-modules:
+  -- other-extensions:
+  build-depends:
+    base,
+    bytestring,
+    http-client,
+    http-conduit,
+    http-types,
+    regex-tdfa,
+
+  hs-source-dirs: common
+  default-language: Haskell2010
 
 executable AOC2015
-    import:           days
-    main-is:          Main.hs
-    -- other-modules:
-    -- other-extensions:
-    build-depends:
-        base,
-        array,
-        bytestring,
-        criterion-measurement,
-        cryptonite,
-        extra,
-        ghc,
-        split,
-        Advent-Of-Code
+  import: days
+  main-is: Main.hs
+  -- other-modules:
+  -- other-extensions:
+  build-depends:
+    Advent-Of-Code,
+    array,
+    base,
+    bytestring,
+    criterion-measurement,
+    cryptonite,
+    extra,
+    ghc,
+    split,
 
-    hs-source-dirs:   2015/app, 2015/src
-    default-language: Haskell2010
+  hs-source-dirs:
+    2015/app
+    2015/src
+
+  default-language: Haskell2010
 
 executable AOC2025
-    import:           warnings, days_new
-    main-is:          Main.hs
-    -- other-modules:
-    -- other-extensions:
-    build-depends:
-        base,
-        array,
-        containers,
-        criterion-measurement,
-        extra,
-        ghc,
-        memoize,
-        primes,
-        range-set-list,
-        safe,
-        sbv,
-        split,
-        Advent-Of-Code
+  import: warnings, days_new
+  main-is: Main.hs
+  -- other-modules:
+  -- other-extensions:
+  build-depends:
+    Advent-Of-Code,
+    array,
+    base,
+    containers,
+    criterion-measurement,
+    extra,
+    ghc,
+    memoize,
+    primes,
+    range-set-list,
+    safe,
+    sbv,
+    split,
 
-    hs-source-dirs:   2025/app, 2025/src
-    default-language: Haskell2010
-    ghc-options: -O2
+  hs-source-dirs:
+    2025/app
+    2025/src
 
+  default-language: Haskell2010
+  ghc-options: -O2
+
+executable AOC2026
+  import: warnings, days_new
+  main-is: Main.hs
+  -- other-modules:
+  -- other-extensions:
+  build-depends:
+    Advent-Of-Code,
+    base,
+    criterion-measurement,
+    ghc,
+    split,
+
+  hs-source-dirs:
+    2026/app
+    2026/src
+
+  default-language: Haskell2010
