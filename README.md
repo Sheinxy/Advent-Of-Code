@@ -66,3 +66,4 @@ I've been writing up solutions since 2022. (Though I only covered the first few 
 - [2023](./2023)  
 - [2024](./2024)  
 - [2025](./2025)  
+- [2026](./2026)  
