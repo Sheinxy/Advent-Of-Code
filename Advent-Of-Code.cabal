@@ -134,6 +134,7 @@ executable AOC2026
     base,
     criterion-measurement,
     ghc,
+    safe,
     split,
 
   hs-source-dirs:
