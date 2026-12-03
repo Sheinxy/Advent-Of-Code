@@ -1,6 +1,6 @@
 # Chapter 01: Onboard the Christmas Train
 
-## Preambule
+## Preamble
 
 It was a pretty unpeculiar day, except perhaps for the unbearable cold outside.
 I just got home, lit up a candle hoping to warm up my hands with is meager flame.
