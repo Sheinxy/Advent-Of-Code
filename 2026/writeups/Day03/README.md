@@ -7,6 +7,7 @@ some petrichor, whatever that is. (Seriously, I have no idea what it is. Some el
 I had never heard that name before.)
 
 Well, while they collect everything they need, I guess I'll just lay down and rest for a while, I think I deserve it...
+
 ---
 
 I hear someone talking to me during my nap: "Excuse me mister cat, I think we might need your help".
