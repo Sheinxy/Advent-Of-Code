@@ -130,6 +130,7 @@ With our algorithm:
 - pair (B, C) gives us a "left-tilted" square with BC as its bottom edge
 - pair (A, C) gives us a similiar "right-tilted" square but with AC as its right edge
 - pair (B, D) gives us (A, C)
+- pair (C, D) gives us a similar "right-tilted" square but with CD as its top edge
 
 So we counted the square twice.
 
@@ -147,6 +148,7 @@ With our algorithm:
 - pair (B, C) gives us a "left-tilted" square with BC as its bottom edge
 - pair (A, C) a similar "aligned" square but with AC as its right edge
 - pair (B, D) gives us (A, C)
+- pair (C, D) gives us a similar "aligned" square but with CD as its top edge
 So once again we counted the square twice
 
 And finally, the "left-tilted" square:
