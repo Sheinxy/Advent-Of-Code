@@ -162,11 +162,11 @@ A......
 ```
 
 With our algorithm:
-- pair (B, A) gives us a "right-tilted" square with AB as its bottom edge
+- pair (B, A) gives us a "right-tilted" square with AB as its right edge
 - pair (B, D) gives us (A, C)
-- pair (B, C) gives us a "right-tilted" square with BC as its bottom edge
+- pair (B, C) gives us a "right-tilted" square with BC as its right edge
 - pair (A, D) gives us a "right-tilted" square with AD as its top edge
-- pair (A, C) gives us a "right-tilted" square with AC as its top edge
+- pair (A, C) gives us a similar "left-tilted" square with AC as its right edge
 - pair (D, C) gives us (A, B)
 Once again, we counted the square twice.
 
