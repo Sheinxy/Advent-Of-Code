@@ -11,7 +11,7 @@ they contain thunder.
 
 "Ah, I see... Obviously... Wait what? Thunder? As in **thunder** like the noise made by a lightning?", I said, surprised.
 
-- "Yup!", the elf answered, carrying on with their loading of the crate, as if that was just a regular wednesday to them.
+\- "Yup!", the elf answered, carrying on with their loading of the crate, as if that was just a regular wednesday to them.
 
 ---
 
