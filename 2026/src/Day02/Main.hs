@@ -1,9 +1,9 @@
 module Day02.Main (day02) where
 
-import AOC (submit)
-import Data.List (sortBy)
-import Data.Ord
-import Safe (elemIndexJust)
+import           AOC       (submit)
+import           Data.List (sortBy)
+import           Data.Ord
+import           Safe      (elemIndexJust)
 
 type Input = [Int]
 
@@ -22,8 +22,8 @@ partTwo = partOne . sortBy (comparing Down)
 
 day02 :: String -> String -> IO ()
 day02 "parse" = print . parseInput
-day02 "one" = print . partOne . parseInput
-day02 "two" = print . partTwo . parseInput
-day02 "sone" = submit 2026 2 1 . show . partOne . parseInput
-day02 "stwo" = submit 2026 2 2 . show . partTwo . parseInput
-day02 _ = error "Undefined part"
+day02 "one"   = print . partOne . parseInput
+day02 "two"   = print . partTwo . parseInput
+day02 "sone"  = submit 2026 2 1 . show . partOne . parseInput
+day02 "stwo"  = submit 2026 2 2 . show . partTwo . parseInput
+day02 _       = error "Undefined part"
