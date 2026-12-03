@@ -41,6 +41,10 @@ connectBy predicate (x : xs) = go [x] xs
 index2D :: [[a]] -> [((Int, Int), a)]
 index2D g = [((i, j), x) | (i, row) <- zip [0 ..] g, (j, x) <- zip [0 ..] row]
 
+-- Returns all the ordered pairs (with no identity pair) in a list
+getOrderedPairs :: (Ord a) => [a] -> [(a, a)]
+getOrderedPairs xs = [(a, b) | a <- xs, b <- xs, a < b]
+
 -- Takes a list of ordered items and returns its histogram
 count :: (Ord a) => [a] -> [(a, Int)]
 count = map (\xs -> (head xs, length xs)) . group . sort

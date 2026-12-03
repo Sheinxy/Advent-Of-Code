@@ -132,6 +132,7 @@ executable AOC2026
   build-depends:
     Advent-Of-Code,
     base,
+    containers,
     criterion-measurement,
     ghc,
     safe,
