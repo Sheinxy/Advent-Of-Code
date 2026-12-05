@@ -48,3 +48,7 @@ getOrderedPairs xs = [(a, b) | a <- xs, b <- xs, a < b]
 -- Takes a list of ordered items and returns its histogram
 count :: (Ord a) => [a] -> [(a, Int)]
 count = map (\xs -> (head xs, length xs)) . group . sort
+
+-- Get all combinations of length at most n
+combinationsTo :: Int -> [a] -> [[a]]
+combinationsTo n xs = [] : concat [mapM (const xs) [1 .. k] | k <- [1 .. n]]

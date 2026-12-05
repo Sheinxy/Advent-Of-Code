@@ -137,6 +137,7 @@ executable AOC2026
     ghc,
     safe,
     split,
+    text,
 
   hs-source-dirs:
     2026/app
