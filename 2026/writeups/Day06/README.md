@@ -121,7 +121,7 @@ What an annoyance, but it's find. After all, it's just a question of [transforma
 
 Basically, we can rotate, flip, and translate our cordinates, which means we need to find the following transformation matrix:
 
-![A very confusing Matrix](./transformation_matrix.png)
+![A very confusing Matrix](https://media.githubusercontent.com/media/Sheinxy/Advent-Of-Code/refs/heads/main/2026/writeups/Day06/transformation_matrix.png)
 
 That might look scary, but you know what the great thing is here? We don't care about the specific parts of the matrix,
 we just want to find the coefficient. We don't care about getting the rotational angle, the extact translation and the exact scaling factor.
