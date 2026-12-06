@@ -131,11 +131,15 @@ executable AOC2026
   -- other-extensions:
   build-depends:
     Advent-Of-Code,
+    algebraic-graphs,
     base,
     containers,
     criterion-measurement,
+    extra,
     ghc,
+    matrix,
     safe,
+    search-algorithms,
     split,
     text,
 
