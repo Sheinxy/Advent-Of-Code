@@ -127,7 +127,9 @@ executable AOC2025
 executable AOC2026
   import: warnings, days_new
   main-is: Main.hs
-  -- other-modules:
+  other-modules:
+    Day07.Parser
+
   -- other-extensions:
   build-depends:
     Advent-Of-Code,
@@ -138,7 +140,10 @@ executable AOC2026
     extra,
     ghc,
     matrix,
+    memoize,
+    parsec,
     safe,
+    sbv,
     search-algorithms,
     split,
     text,
