@@ -139,6 +139,7 @@ executable AOC2026
     criterion-measurement,
     extra,
     ghc,
+    integer-roots,
     matrix,
     memoize,
     parsec,
