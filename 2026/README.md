@@ -11,8 +11,8 @@ Watch me code in Haskell for 12 days straight
 | 04 | [Code](https://github.com/Sheinxy/Advent-Of-Code/blob/main/2026/src/Day04/Main.hs) | [WriteUp](./writeups/Day04) |✅|✅|
 | 05 | [Code](https://github.com/Sheinxy/Advent-Of-Code/blob/main/2026/src/Day05/Main.hs) | [WriteUp](./writeups/Day05) |✅|✅|
 | 06 | [Code](https://github.com/Sheinxy/Advent-Of-Code/blob/main/2026/src/Day06/Main.hs) | [WriteUp](./writeups/Day06) |✅|✅|
-| 07 | [Code](https://github.com/Sheinxy/Advent-Of-Code/blob/main/2026/src/Day07/Main.hs) | [WriteUp](./writeups/Day07) |   |   |
-| 08 | [Code](https://github.com/Sheinxy/Advent-Of-Code/blob/main/2026/src/Day08/Main.hs) | [WriteUp](./writeups/Day08) |   |   |
+| 07 | [Code](https://github.com/Sheinxy/Advent-Of-Code/blob/main/2026/src/Day07/Main.hs) | [WriteUp](./writeups/Day07) |✅|✅|
+| 08 | [Code](https://github.com/Sheinxy/Advent-Of-Code/blob/main/2026/src/Day08/Main.hs) | [WriteUp](./writeups/Day08) |✅|✅|
 | 09 | [Code](https://github.com/Sheinxy/Advent-Of-Code/blob/main/2026/src/Day09/Main.hs) | [WriteUp](./writeups/Day09) |   |   |
 | 10 | [Code](https://github.com/Sheinxy/Advent-Of-Code/blob/main/2026/src/Day10/Main.hs) | [WriteUp](./writeups/Day10) |   |   |
 | 11 | [Code](https://github.com/Sheinxy/Advent-Of-Code/blob/main/2026/src/Day11/Main.hs) | [WriteUp](./writeups/Day11) |   |   |
