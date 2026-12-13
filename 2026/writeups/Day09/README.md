@@ -99,7 +99,7 @@ getAt (i, j) grid = do
 
 Now, for a given tile, we need to check if it can be connected to its neighbours.
 
-For example, it can be connected to the top tile if it is a 'F', a '7' or a '|'. A '#', a 'L', a 'J' or a '-' would be a blocking one. A '.' is a special case: we don't know yet its shape, and therefore we can't deduce anything.
+For example, it can be connected to the top tile if it is a 'F', a '7' or a '\|'. A '#', a 'L', a 'J' or a '-' would be a blocking one. A '.' is a special case: we don't know yet its shape, and therefore we can't deduce anything.
 
 Because we have three different possibilities, I'm using a [trilean](https://en.wikipedia.org/wiki/Three-valued_logic) datatype:
 
