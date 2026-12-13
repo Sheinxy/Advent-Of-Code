@@ -133,6 +133,7 @@ executable AOC2026
   -- other-extensions:
   build-depends:
     Advent-Of-Code,
+    array,
     algebraic-graphs,
     base,
     containers,
