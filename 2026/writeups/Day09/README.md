@@ -130,8 +130,8 @@ getValue connections = case connections of
   [_, No, No, _]   -> 'L'
   [Yes, _, Yes, _] -> 'J'
   [_, No, _, No]   -> 'J'
-  [Yes, Yes, _, _] -> '|'
-  [_, _, No, No]   -> '|'
+  [Yes, Yes, _, _] -> '\|'
+  [_, _, No, No]   -> '\|'
   [_, _, Yes, Yes] -> '-'
   [No, No, _, _]   -> '-'
   _                -> '.'
@@ -171,7 +171,7 @@ Now that the grid is filled, we can just compute the printing time by following 
 
 ```hs
 getPrintingTime :: Char -> Int
-getPrintingTime '|' = 2
+getPrintingTime '\|' = 2
 getPrintingTime '-' = 3
 getPrintingTime 'F' = 5
 getPrintingTime '7' = 7
@@ -209,7 +209,7 @@ My first try was to try and solve it anyway even with a slow algorithm (after al
   - Getting on a tile from an impossible direction is a wrong path (e.g falling onto an 'F' tile while going eastbound)
   - Obstruction tiles are obviously wrong tiles
 - If the current tile I'm at is a known tile, I follow along, changing my direction depending on the shape (for example, if I'm going eastbound and I fall onto a '7' tile, then I now go southbound)
-- If the current tile is a '.', I first see if I can deduce it's shape, in which case I write it down as this shape, otherwise I look at each possible shape (for example, if I was going southbound to get here, then this tile can be either '|', 'L' or 'J'). For each possible shape:
+- If the current tile is a '.', I first see if I can deduce it's shape, in which case I write it down as this shape, otherwise I look at each possible shape (for example, if I was going southbound to get here, then this tile can be either '\|', 'L' or 'J'). For each possible shape:
   - I write the current tile as this shape, and I move on to the next tile.
   - If the path that I get with this shape is a right path I can stop here: I found the answer
 - If none of the shapes gave me a right path, then I put back a '.' tile and I backtrack to the previous one.
@@ -240,7 +240,7 @@ Consider the following:
 ?.#
 ```
 
-The middle tile is undecidable according to part 1, because it could either be a 'L' or a '|'.
+The middle tile is undecidable according to part 1, because it could either be a 'L' or a '\|'.
 
 Now, let's zoom out a little bit:
 
@@ -254,7 +254,7 @@ Now, let's zoom out a little bit:
 
 (Here `[...]` means that there are more unknown tiles and `[---]` means that there are more known and connected tiles, but the important thing is that the `F`, `7`, `J` and `L` are all connected by a continuous wire of known tiles)
 
-Then, we know that the middle tile cannot be a '|'. If it were, then the bottom one would have to connect the `L` to the middle tile, closing the loop and leaving the right tile untouched:
+Then, we know that the middle tile cannot be a '\|'. If it were, then the bottom one would have to connect the `L` to the middle tile, closing the loop and leaving the right tile untouched:
 
 ```
 #F-[----]-7
