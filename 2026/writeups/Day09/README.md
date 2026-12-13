@@ -16,7 +16,7 @@ it's a grid with different kind of tiles.
 The tiles are the following:
 - '#' is an obstruction, a tile where the current cannot pass through
 - '.' is a damaged tile. It is a tile that used to be one of the next types of tiles, but that is now broken.
-- '|' and '-' which are tiles where the current passed through respectively vertically or horizontally.
+- '\|' and '-' which are tiles where the current passed through respectively vertically or horizontally.
 - 'F', '7', 'L', 'J' tiles, which are corner shaped traces: the current passes through following a turn.
 
 ```
