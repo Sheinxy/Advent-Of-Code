@@ -100,11 +100,14 @@ partTwo = product . map computeBroadcastedRegion
 ```
 
 ```
-ay 10:
+Day 10:
+38849740800
+    Part one: 10.64 ms
 ^Cuser interrupt
-    Part two: 454.1 s
+    Part two: 2516 s
 Total:
-    454.2 s
+    2516 s
+c^C
 ```
 
 Alright, that may be a bit too long... Let's make it a bit faster! :3c
