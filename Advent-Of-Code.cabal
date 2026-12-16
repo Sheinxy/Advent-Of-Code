@@ -129,6 +129,7 @@ executable AOC2026
   main-is: Main.hs
   other-modules:
     Day07.Parser
+    Day11.Parser
 
   -- other-extensions:
   build-depends:

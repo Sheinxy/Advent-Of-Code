@@ -15,5 +15,5 @@ Watch me code in Haskell for 12 days straight
 | 08 | [Code](https://github.com/Sheinxy/Advent-Of-Code/blob/main/2026/src/Day08/Main.hs) | [WriteUp](./writeups/Day08) |✅|✅|
 | 09 | [Code](https://github.com/Sheinxy/Advent-Of-Code/blob/main/2026/src/Day09/Main.hs) | [WriteUp](./writeups/Day09) |✅|✅|
 | 10 | [Code](https://github.com/Sheinxy/Advent-Of-Code/blob/main/2026/src/Day10/Main.hs) | [WriteUp](./writeups/Day10) |✅|✅|
-| 11 | [Code](https://github.com/Sheinxy/Advent-Of-Code/blob/main/2026/src/Day11/Main.hs) | [WriteUp](./writeups/Day11) |   |   |
+| 11 | [Code](https://github.com/Sheinxy/Advent-Of-Code/blob/main/2026/src/Day11/Main.hs) | [WriteUp](./writeups/Day11) |✅|✅|
 | 12 | [Code](https://github.com/Sheinxy/Advent-Of-Code/blob/main/2026/src/Day12/Main.hs) | [WriteUp](./writeups/Day12) |   |   |
