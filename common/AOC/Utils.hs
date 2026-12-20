@@ -52,3 +52,7 @@ count = map (\xs -> (head xs, length xs)) . group . sort
 -- Get all combinations of length at most n
 combinationsTo :: Int -> [a] -> [[a]]
 combinationsTo n xs = [] : concat [mapM (const xs) [1 .. k] | k <- [1 .. n]]
+
+safeOnList :: ([a] -> b) -> [a] -> Maybe b
+safeOnList _ [] = Nothing
+safeOnList f xs = Just $ f xs
