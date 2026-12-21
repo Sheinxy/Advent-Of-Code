@@ -59,7 +59,7 @@ mundanePathLen room = fromList pathLens
     getPathTo p = bfs neighbours (== p)
       where
         neighbours (i, j) = filter isWalkable [(i + 1, j), (i - 1, j), (i, j + 1), (i, j - 1)]
-        isWalkable pos = (== '.') $ findWithDefault '#' pos r
+        isWalkable pos = (== '.') $ findWithDefault '#' pos m
 
 recursivePathLen :: Room -> Map Char CostMap -> CostMap
 recursivePathLen room costs = fromList pathLens
@@ -87,11 +87,11 @@ recursivePathLen room costs = fromList pathLens
           | pos `Set.notMember` ends = withCost
           | otherwise = withCost'
           where
-            currentCosts = costs ! (m ! pos)
+            currentCosts = costs ! (r ! pos)
             nexts =
               filter ((/= dir) . fst) $
                 filter
-                  ((`Map.member` m) . snd)
+                  ((`Map.member` r) . snd)
                   [(Bottom, (i + 1, j)), (Top, (i - 1, j)), (Right', (i, j + 1)), (Left', (i, j - 1))]
             withCost =
               map (second ((+ 1) . fromJust))

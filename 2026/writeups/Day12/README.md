@@ -112,7 +112,7 @@ mundanePathLen room = fromList pathLens
     getPathTo p = bfs neighbours (== p)
       where
         neighbours (i, j) = filter isWalkable [(i + 1, j), (i - 1, j), (i, j + 1), (i, j - 1)]
-        isWalkable pos = (== '.') $ findWithDefault '#' pos r
+        isWalkable pos = (== '.') $ findWithDefault '#' pos m
 ```
 
 Now, this idea will still work if we recurse one more time. The only difference now is that in order to compute the cost for going from one tile to another, we need to do a shortest-path search for each pair of sides of the mundane mode. There are going to be a few key differences here:
@@ -159,11 +159,11 @@ recursivePathLen room costs = fromList pathLens
           | pos `Set.notMember` ends = withCost
           | otherwise = withCost'
           where
-            currentCosts = costs ! (m ! pos)
+            currentCosts = costs ! (r ! pos)
             nexts =
               filter ((/= dir) . fst) $
                 filter
-                  ((`Map.member` m) . snd)
+                  ((`Map.member` r) . snd)
                   [(Bottom, (i + 1, j)), (Top, (i - 1, j)), (Right', (i, j + 1)), (Left', (i, j - 1))]
             withCost =
               map (second ((+ 1) . fromJust))
